@@ -1,6 +1,6 @@
 ---
 name: ae-mg-animation-kit
-description: Build a complete flat-graphics MG (motion graphics) explainer in After Effects by script — storyboard, per-shot comp organization, PIL pre-rendered vector graphics, icon rasterising, TTS voice-over, original score, 50fps render and spec-compliant H.264 delivery. Use when the user asks to 做 MG 动画 / MG 科普片 / 动态影像设计作业 / AE 制作动画 / 用脚本批量建 AE 工程 / 分镜合成 / AE 自动化出片, or wants an AE project organised as master-comp + per-shot comps with a fixed delivery spec (resolution / fps / duration / bitrate). Also use when the deliverable must be **natively editable** (工程里不能是图片 / 元素要能改 / 需要可编辑的 AE 工程) — see `references/native-shape-text-layers.md`.
+description: Script a complete flat-graphics MG explainer in After Effects: storyboard → per-shot comps → PIL graphics → TTS voice-over → original score → 50fps headless render → spec H.264. Use for 做 MG 动画 / MG 科普片 / 用脚本批量建 AE 工程 / AE 自动化出片 / 可编辑 AE 工程 (native editable layers).
 agent_created: true
 ---
 
