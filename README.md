@@ -8,6 +8,13 @@
 
 **用脚本产出一条完整的扁平化 MG 动画科普片：分镜 → 段落合成 → PIL 预渲染图形 → 配音配乐 → 无界面渲染 → 卡规格编码。**
 
+### English overview
+
+Script a complete flat-graphics motion-graphics explainer end to end: storyboard → per-shot
+After Effects comps → PIL prerendered graphics → voice-over & score → headless render →
+spec-compliant H.264. Includes **30 silent-failure pitfalls** and 6 runnable scripts; the
+self-test runs without After Effects.
+
 *Script-drives After Effects to build a whole flat-graphics motion-graphics explainer: storyboard, per-shot comps, PIL pre-rendered graphics, TTS voice-over, original score, headless render and spec-compliant H.264 delivery.*
 
 ---
